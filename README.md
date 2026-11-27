@@ -47,6 +47,7 @@ File: `rainfall in india 1901-2015.csv`
 - Jupyter Notebook
 
 ## 🚀 Getting Started
+
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/ahmadsahalscholar-hub/rainfall-in-india-1901-2015.git
